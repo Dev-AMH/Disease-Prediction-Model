@@ -1,0 +1,6 @@
+{
+  "name": "Disease Prediction Studio",
+  "description": "An interactive machine learning playground for disease prediction from medical datasets, complete with a deployable Streamlit and Python source code exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
